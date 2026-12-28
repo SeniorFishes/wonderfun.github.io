@@ -9,6 +9,7 @@
   <script type="module">
   // Import the functions you need from the SDKs you need
   import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js";
+  import { getDatabase } from "https://www.gstatic.com";
   // TODO: Add SDKs for Firebase products that you want to use
   // https://firebase.google.com/docs/web/setup#available-libraries
 
@@ -25,6 +26,8 @@
 
   // Initialize Firebase
   const app = initializeApp(firebaseConfig);
+  const db = getDatabase(app);
+  console.log("Connected", db)
 </script>
 
 <h1 style="text-align:center;">
